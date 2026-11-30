@@ -58,11 +58,11 @@
                         "id": 7634677,
                         "language": "C",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-27T14:17:15Z",
+                        "last_commit": "2026-11-30T07:21:20Z",
                         "open_issues": 1722,
                         "owner": "openssl",
                         "repo": "openssl",
-                        "stars": 31576,
+                        "stars": 31584,
                         "topics": [
                           "cryptography",
                           "decryption",
@@ -94,7 +94,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:56:42.468Z",
+    "last_updated": "2026-11-30T21:26:31.281Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
@@ -106,7 +106,7 @@
       "open_issues": 190,
       "owner": "trimstray",
       "repo": "the-book-of-secret-knowledge",
-      "stars": 262318,
+      "stars": 262613,
       "topics": [
         "awesome",
         "awesome-list",
